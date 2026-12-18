@@ -22,6 +22,25 @@ let booleanisLoggedIn = Boolean(isLoggedIn)
 
 let someNumber= 33
 let stringNumber = String(someNumber)
-console.log(stringNumber);
-console.log(typeof stringNumber);
+// console.log(stringNumber);
+// console.log(typeof stringNumber);
 
+// operations
+
+let value=3
+let negValue=-value
+// console.log(negValue)
+
+let str1="hello"
+let str2=" utkarsh"
+let str3=str1+str2
+// console.log(str3);
+
+// // string first hai to sbhi ko string maane jayega nhi 
+
+// console.log("1"+2+2)
+// console.log(1+2+"2")
+
+let gamecounter = 100
+++gamecounter;
+// console.log(gamecounter);
